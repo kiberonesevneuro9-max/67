@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>результат</title>
+</head>
+<body>
+    <h1>ответ сервера</h1>
+    <p><strong>ты написал</strong></p>
+    <blockquote>{{ user_message }}</blockquote>
+    <p><strong>сервер отвечает:</strong> {{ reply }}</p>
+    <p><a href="/">вернуться назад</a></p>
+</body>
+</html> 

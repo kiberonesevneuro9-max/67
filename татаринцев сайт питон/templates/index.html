@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>мой первый сайт но я без мозгов - урок 1</title>
+</head>
+<body>
+    <h1>мой первый сайт но я без мозгов</h1>
+    <p>сегодня мы научимся отправлять данныне на серввер и получать ответ.</p>
+    <form action="/submit" method="post">
+      <label for="message">напиши как ты себя чувствуешь:</label><br>
+      <textarea id="message" name="message" rows="4" cols="50"
+                placeholder="например сегодня у меня катострофически ужаснейшее настроение!"></textarea><br>
+      <button type="submit">отправить</button>
+    </form>
+    </body>
+
+    <p>после отправки тебя перенаправит на страницу с товетом сервера</p>
+</body>
+</html>
